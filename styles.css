@@ -1,0 +1,40 @@
+.container h2 {
+	display: flex;
+	justify-content: center;
+}
+
+.container {
+	width: 90%;
+	margin: auto;
+}
+
+.images {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.images img {
+	width: 30%;
+	height: 205px;
+	margin: 2px;
+}
+
+@media (max-width: 700px) {
+	
+    .images {
+        flex-direction: column; /* Stacks text and images on smaller screens. */
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .images img {
+        max-width: 100%;
+    }
+
+    h2 {
+    	font-size:30px;
+    }
+}
